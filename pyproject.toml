@@ -22,7 +22,7 @@ dev = [
     "rich==15.0.0",
     "rootutils==1.0.7",
     "ruff==0.17.6",
-    "wandb==0.31.0",
+    "wandb==0.31.2",
 ]
 
 [tool.ruff.lint]
