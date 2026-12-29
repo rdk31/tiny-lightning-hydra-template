@@ -21,7 +21,7 @@ dev = [
     "pre-commit==4.7.0",
     "rich==15.0.0",
     "rootutils==1.0.7",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
     "wandb==0.31.3",
 ]
 
